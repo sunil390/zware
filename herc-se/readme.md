@@ -63,3 +63,4 @@ cat <<'EOF' >> ~/.config/containers/containers.conf
 compose_warning_logs = false
 EOF
 ```
+12. docker compose -f container/compose.yaml exec storage /app/dscli -hmc1 localhost -user admin -passwd passw0rd
