@@ -18,6 +18,8 @@ EOF
 cat <<'EOF' > ~/.config/containers/containers.conf
 [engine]
 runtime = "crun"
+compose_warning_logs = false
+
 [engine.runtimes]
 crun = ["/usr/bin/crun"]
 EOF
