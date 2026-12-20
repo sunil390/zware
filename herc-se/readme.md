@@ -52,4 +52,12 @@ autosetup: se2: tape library TL01 defined
 autosetup: done. Log on as SYSPROG or OPERATOR to operate, ACSADMIN for users and definitions; the storage console as admin (STORAGE_PASSWORD); the tape library console as admin (TAPE_PASSWORD).
 ```
 9. docker compose -f container/compose.yaml stop
-10. docker compose -f container/compose.yaml up -d 
+10. docker compose -f container/compose.yaml up -d
+11. sudo touch /etc/containers/nodocker
+```
+cat <<'EOF' >> ~/.config/containers/containers.conf
+
+[engine.compose]
+compose_warning_logs = false
+EOF
+```
