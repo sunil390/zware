@@ -4,7 +4,7 @@
 
 1. sudo mkdir -p /var/lib/podman-sunil390
 2. sudo chown -R sunil390:sunil390 /var/lib/podman-sunil390
-3.
+3. git clone -b docker-dev https://github.com/vinatron/HERC-SE.git && cd HERC-SE
 ```
 cat <<'EOF' > ~/.config/containers/storage.conf
 [storage]
